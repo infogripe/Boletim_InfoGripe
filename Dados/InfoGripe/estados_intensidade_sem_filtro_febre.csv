@@ -1,26 +1,28 @@
 intensidade;CO_UF;DS_UF_SIGLA;ano;semana_epi
-Segurança;53;DF;2026;50
-Segurança;52;GO;2026;50
-Risco;51;MT;2026;50
-Alerta;50;MS;2026;50
-Baixo risco;43;RS;2026;50
-Alerta;42;SC;2026;50
-Segurança;41;PR;2026;50
-Segurança;35;SP;2026;50
-Risco;33;RJ;2026;50
-Segurança;32;ES;2026;50
-Alerta;31;MG;2026;50
-Segurança;29;BA;2026;50
-Segurança;28;SE;2026;50
-Segurança;27;AL;2026;50
-Segurança;25;PB;2026;50
-Baixo risco;23;CE;2026;50
-Baixo risco;22;PI;2026;50
-Alerta;21;MA;2026;50
-Segurança;17;TO;2026;50
-Baixo risco;16;AP;2026;50
-Alerta;15;PA;2026;50
-Alerta;14;RR;2026;50
-Segurança;13;AM;2026;50
-Baixo risco;12;AC;2026;50
-Segurança;11;RO;2026;50
+Segurança;53;DF;2026;49
+Segurança;52;GO;2026;49
+Risco;51;MT;2026;49
+Alerta;50;MS;2026;49
+Baixo risco;43;RS;2026;49
+Segurança;42;SC;2026;49
+Segurança;41;PR;2026;49
+Segurança;35;SP;2026;49
+Risco;33;RJ;2026;49
+Segurança;32;ES;2026;49
+Alerta;31;MG;2026;49
+Segurança;29;BA;2026;49
+Segurança;28;SE;2026;49
+Segurança;27;AL;2026;49
+Baixo risco;26;PE;2026;49
+Segurança;25;PB;2026;49
+Baixo risco;24;RN;2026;49
+Baixo risco;23;CE;2026;49
+Baixo risco;22;PI;2026;49
+Alerta;21;MA;2026;49
+Alerta;17;TO;2026;49
+Baixo risco;16;AP;2026;49
+Segurança;15;PA;2026;49
+Alerta;14;RR;2026;49
+Segurança;13;AM;2026;49
+Baixo risco;12;AC;2026;49
+Segurança;11;RO;2026;49
